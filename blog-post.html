@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài viết về nhạc chữa lành và meditation từ Positive Healing Music">
+    <meta name="robots" content="index, follow">
+    
+    <title>Bài Viết - Positive Healing Music</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/blog-post.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <h1><a href="index.html" style="text-decoration: none; color: #4CAF50;">Positive Healing Music</a></h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html#home">Trang Chủ</a>
+                <a href="index.html#about">Giới Thiệu</a>
+                <a href="index.html#videos">Video</a>
+                <a href="index.html#blog">Blog</a>
+                <a href="index.html#contact">Liên Hệ</a>
+            </nav>
+            <button class="nav-toggle" id="nav-toggle">☰</button>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Trang Chủ</a> › <a href="index.html#blog">Blog</a> › <span>Chi Tiết Bài Viết</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="blog-post-main">
+        <div class="container">
+            <div class="blog-layout">
+                <!-- Main Article -->
+                <article class="blog-article">
+                    <div id="loading" class="loading-container">
+                        <div class="loading"></div>
+                        <p>Đang tải bài viết...</p>
+                    </div>
+                    
+                    <div id="blog-content" class="blog-content" style="display: none;">
+                        <!-- Content sẽ được load ở đây -->
+                    </div>
+                    
+                    <div id="post-not-found" class="post-not-found" style="display: none;">
+                        <h1>Không Tìm Thấy Bài Viết</h1>
+                        <p>Bài viết bạn đang tìm kiếm không tồn tại hoặc đã bị xóa.</p>
+                        <a href="index.html#blog" class="btn btn-primary">Quay Lại Blog</a>
+                    </div>
+                </article>
+
+                <!-- Sidebar -->
+                <aside class="blog-sidebar">
+                    <!-- Author Info -->
+                    <div class="sidebar-widget">
+                        <h3>Về Tác Giả</h3>
+                        <div class="author-info">
+                            <h4>Positive Healing Music</h4>
+                            <p>Chuyên gia về nhạc chữa lành và meditation, mang đến những giai điệu tích cực cho tâm hồn.</p>
+                            <a href="https://www.youtube.com/@PositiveHealingMusic-s8w" target="_blank" class="btn btn-small">
+                                📺 Theo dõi YouTube
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Related Posts -->
+                    <div class="sidebar-widget">
+                        <h3>Bài Viết Liên Quan</h3>
+                        <div id="related-posts" class="related-posts">
+                            <!-- Related posts sẽ được load ở đây -->
+                        </div>
+                    </div>
+
+                    <!-- Social Share -->
+                    <div class="sidebar-widget">
+                        <h3>Chia Sẻ Bài Viết</h3>
+                        <div class="social-share">
+                            <button class="btn btn-small" onclick="shareOnFacebook()">📘 Facebook</button>
+                            <button class="btn btn-small" onclick="shareOnTwitter()">🐦 Twitter</button>
+                            <button class="btn btn-small" onclick="copyLink()">📋 Copy Link</button>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Positive Healing Music</h3>
+                    <p>Mang đến những giai điệu chữa lành tích cực cho tâm hồn bạn.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liên Kết</h4>
+                    <ul>
+                        <li><a href="index.html#home">Trang Chủ</a></li>
+                        <li><a href="index.html#about">Giới Thiệu</a></li>
+                        <li><a href="index.html#videos">Video</a></li>
+                        <li><a href="index.html#blog">Blog</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Positive Healing Music. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/blog-post.js"></script>
+</body>
+</html>

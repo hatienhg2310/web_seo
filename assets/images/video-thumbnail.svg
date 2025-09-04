@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:0.9" />
+    </linearGradient>
+    
+    <linearGradient id="circleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#81C784" />
+      <stop offset="100%" style="stop-color:#4CAF50" />
+    </linearGradient>
+    
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="200" rx="10" fill="url(#bgGradient)"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="50" cy="50" r="20" fill="url(#circleGradient)" opacity="0.6" filter="url(#shadow)"/>
+  <circle cx="250" cy="150" r="25" fill="url(#circleGradient)" opacity="0.5" filter="url(#shadow)"/>
+  <circle cx="200" cy="40" r="15" fill="url(#circleGradient)" opacity="0.4" filter="url(#shadow)"/>
+  
+  <!-- Music visualization bars -->
+  <g opacity="0.8">
+    <rect x="80" y="80" width="8" height="40" fill="#fff" rx="4"/>
+    <rect x="95" y="70" width="8" height="60" fill="#fff" rx="4"/>
+    <rect x="110" y="85" width="8" height="45" fill="#fff" rx="4"/>
+    <rect x="125" y="75" width="8" height="55" fill="#fff" rx="4"/>
+    <rect x="140" y="90" width="8" height="40" fill="#fff" rx="4"/>
+    <rect x="155" y="80" width="8" height="50" fill="#fff" rx="4"/>
+    <rect x="170" y="85" width="8" height="45" fill="#fff" rx="4"/>
+  </g>
+  
+  <!-- Play button -->
+  <circle cx="150" cy="100" r="30" fill="#fff" opacity="0.9" filter="url(#shadow)"/>
+  <polygon points="140,85 140,115 170,100" fill="#4CAF50"/>
+  
+  <!-- Music notes -->
+  <g opacity="0.7">
+    <circle cx="60" cy="120" r="3" fill="#fff"/>
+    <path d="M58 118 L58 122 L56 122 L56 124 L60 124 L60 122 L58 122 Z" fill="#fff"/>
+    
+    <circle cx="240" cy="80" r="4" fill="#fff"/>
+    <path d="M238 78 L238 82 L236 82 L236 84 L240 84 L240 82 L238 82 Z" fill="#fff"/>
+  </g>
+  
+  <!-- Peaceful symbols -->
+  <g opacity="0.6">
+    <circle cx="180" cy="160" r="12" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M175 155 L185 165 M175 165 L185 155" stroke="#fff" stroke-width="2"/>
+    
+    <circle cx="70" cy="170" r="10" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M66 166 L74 174 M66 174 L74 166" stroke="#fff" stroke-width="2"/>
+  </g>
+  
+  <!-- Text overlay -->
+  <rect x="0" y="140" width="300" height="60" fill="rgba(0,0,0,0.3)"/>
+  <text x="150" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#fff">
+    Healing Music
+  </text>
+  <text x="150" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#fff" opacity="0.9">
+    Relax & Meditate
+  </text>
+</svg>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Quản Lý Blog - Positive Healing Music</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Quản Lý Blog</h1>
+            </div>
+            <div class="admin-nav">
+                <a href="index.html" class="btn btn-secondary">Về Trang Chủ</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="admin-main">
+        <div class="container">
+            <!-- Tabs -->
+            <div class="admin-tabs">
+                <button class="tab-button active" data-tab="create">Tạo Bài Viết Mới</button>
+                <button class="tab-button" data-tab="manage">Quản Lý Bài Viết</button>
+            </div>
+
+            <!-- Create Post Tab -->
+            <div id="create-tab" class="tab-content active">
+                <div class="admin-section">
+                    <h2>Tạo Bài Viết Mới</h2>
+                    <form id="blog-form" class="blog-form">
+                        <div class="form-group">
+                            <label for="post-title">Tiêu Đề Bài Viết *</label>
+                            <input type="text" id="post-title" name="title" required 
+                                   placeholder="Nhập tiêu đề bài viết...">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="post-excerpt">Mô Tả Ngắn *</label>
+                            <textarea id="post-excerpt" name="excerpt" rows="3" required 
+                                      placeholder="Mô tả ngắn gọn về nội dung bài viết..."></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="post-image">URL Hình Ảnh</label>
+                                <input type="url" id="post-image" name="image" 
+                                       placeholder="https://via.placeholder.com/300x200">
+                                <small>Để trống sẽ sử dụng hình ảnh mặc định</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="post-category">Danh Mục</label>
+                                <select id="post-category" name="category">
+                                    <option value="meditation">Meditation</option>
+                                    <option value="healing">Chữa Lành</option>
+                                    <option value="relaxation">Thư Giãn</option>
+                                    <option value="nature">Âm Thanh Thiên Nhiên</option>
+                                    <option value="tips">Mẹo Hay</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="post-content">Nội Dung Bài Viết *</label>
+                            <textarea id="post-content" name="content" rows="10" required 
+                                      placeholder="Viết nội dung bài viết tại đây..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="post-tags">Tags (phân cách bằng dấu phẩy)</label>
+                            <input type="text" id="post-tags" name="tags" 
+                                   placeholder="meditation, thư giãn, chữa lành">
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" id="preview-btn" class="btn btn-secondary">Xem Trước</button>
+                            <button type="submit" class="btn btn-primary">Xuất Bản Bài Viết</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Manage Posts Tab -->
+            <div id="manage-tab" class="tab-content">
+                <div class="admin-section">
+                    <div class="section-header">
+                        <h2>Quản Lý Bài Viết</h2>
+                        <div class="search-box">
+                            <input type="text" id="search-posts" placeholder="Tìm kiếm bài viết...">
+                        </div>
+                    </div>
+                    
+                    <div class="posts-list" id="posts-list">
+                        <!-- Posts sẽ được load ở đây -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Preview Modal -->
+            <div id="preview-modal" class="modal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Xem Trước Bài Viết</h3>
+                        <button class="modal-close">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <div id="preview-content" class="blog-post-preview">
+                            <!-- Preview content sẽ được load ở đây -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Messages -->
+    <div id="message-container" class="message-container">
+        <!-- Messages sẽ được hiển thị ở đây -->
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/admin.js"></script>
+</body>
+</html>

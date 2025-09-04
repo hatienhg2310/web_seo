@@ -1,0 +1,41 @@
+{
+    "name": "Positive Healing Music",
+    "short_name": "PHM",
+    "description": "Nhạc chữa lành tích cực, giúp thư giãn và giảm stress",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#2ecc71",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "assets/images/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/images/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "categories": ["music", "health", "lifestyle"],
+    "lang": "vi",
+    "scope": "/",
+    "shortcuts": [
+        {
+            "name": "Xem Video",
+            "short_name": "Videos",
+            "description": "Xem các video nhạc chữa lành",
+            "url": "/#videos",
+            "icons": [{ "src": "assets/images/icon-96.png", "sizes": "96x96" }]
+        },
+        {
+            "name": "Blog",
+            "short_name": "Blog",
+            "description": "Đọc các bài viết về meditation",
+            "url": "/#blog",
+            "icons": [{ "src": "assets/images/icon-96.png", "sizes": "96x96" }]
+        }
+    ]
+}

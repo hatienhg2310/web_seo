@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Disallow admin pages
+Disallow: /admin.html
+
+# Disallow assets folders from indexing
+Disallow: /assets/js/
+Disallow: /assets/css/
+
+# Allow images
+Allow: /assets/images/
+
+# Sitemap
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 1

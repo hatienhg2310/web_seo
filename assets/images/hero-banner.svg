@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#4CAF50;stop-opacity:0.2" />
+    </linearGradient>
+    
+    <linearGradient id="mountainGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2E7D32;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#1B5E20;stop-opacity:0.6" />
+    </linearGradient>
+    
+    <linearGradient id="waterGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4FC3F7;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#29B6F6;stop-opacity:0.3" />
+    </linearGradient>
+    
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="400" fill="url(#skyGradient)"/>
+  
+  <!-- Mountains -->
+  <path d="M0 300 L200 150 L400 250 L600 100 L800 200 L800 400 Z" fill="url(#mountainGradient)" filter="url(#blur)"/>
+  
+  <!-- Waterfall -->
+  <path d="M650 50 L650 400" stroke="#4FC3F7" stroke-width="8" opacity="0.6" filter="url(#blur)"/>
+  <path d="M650 50 L650 400" stroke="#29B6F6" stroke-width="4" opacity="0.8"/>
+  
+  <!-- Water pool -->
+  <ellipse cx="650" cy="380" rx="60" ry="20" fill="url(#waterGradient)" opacity="0.5"/>
+  
+  <!-- Trees -->
+  <g opacity="0.7">
+    <circle cx="100" cy="280" r="25" fill="#4CAF50"/>
+    <circle cx="120" cy="260" r="20" fill="#4CAF50"/>
+    <circle cx="140" cy="290" r="22" fill="#4CAF50"/>
+    
+    <circle cx="300" cy="320" r="28" fill="#4CAF50"/>
+    <circle cx="320" cy="300" r="23" fill="#4CAF50"/>
+    <circle cx="340" cy="330" r="25" fill="#4CAF50"/>
+    
+    <circle cx="500" cy="270" r="26" fill="#4CAF50"/>
+    <circle cx="520" cy="250" r="21" fill="#4CAF50"/>
+    <circle cx="540" cy="280" r="24" fill="#4CAF50"/>
+  </g>
+  
+  <!-- Floating music notes -->
+  <g opacity="0.6">
+    <circle cx="150" cy="80" r="4" fill="#fff"/>
+    <path d="M148 78 L148 82 L146 82 L146 84 L150 84 L150 82 L148 82 Z" fill="#fff"/>
+    
+    <circle cx="250" cy="120" r="3" fill="#fff"/>
+    <path d="M248 120 L248 124 L246 124 L246 126 L250 126 L250 124 L248 124 Z" fill="#fff"/>
+    
+    <circle cx="450" cy="90" r="4" fill="#fff"/>
+    <path d="M448 88 L448 92 L446 92 L446 94 L450 94 L450 92 L448 92 Z" fill="#fff"/>
+    
+    <circle cx="600" cy="60" r="3" fill="#fff"/>
+    <path d="M598 58 L598 62 L596 62 L596 64 L600 64 L600 62 L598 62 Z" fill="#fff"/>
+  </g>
+  
+  <!-- Sun -->
+  <circle cx="700" cy="80" r="25" fill="#FFD700" opacity="0.6"/>
+  <g opacity="0.4">
+    <line x1="700" y1="45" x2="700" y2="35" stroke="#FFD700" stroke-width="3"/>
+    <line x1="700" y1="125" x2="700" y2="135" stroke="#FFD700" stroke-width="3"/>
+    <line x1="675" y1="60" x2="665" y2="60" stroke="#FFD700" stroke-width="3"/>
+    <line x1="735" y1="60" x2="745" y2="60" stroke="#FFD700" stroke-width="3"/>
+    <line x1="675" y1="100" x2="665" y2="100" stroke="#FFD700" stroke-width="3"/>
+    <line x1="735" y1="100" x2="745" y2="100" stroke="#FFD700" stroke-width="3"/>
+  </g>
+  
+  <!-- Peaceful elements -->
+  <g opacity="0.5">
+    <circle cx="200" cy="180" r="15" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M195 175 L205 185 M195 185 L205 175" stroke="#fff" stroke-width="2"/>
+    
+    <circle cx="400" cy="150" r="12" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M396 146 L404 154 M396 154 L404 146" stroke="#fff" stroke-width="2"/>
+  </g>
+</svg>

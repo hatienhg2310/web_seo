@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" width="400" height="120">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:0.9" />
+    </linearGradient>
+    
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffffff" />
+      <stop offset="100%" style="stop-color:#f0f0f0" />
+    </linearGradient>
+    
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="120" rx="15" fill="url(#bgGradient)" stroke="#fff" stroke-width="2"/>
+  
+  <!-- Music notes decoration -->
+  <g opacity="0.3">
+    <circle cx="50" cy="30" r="8" fill="#fff"/>
+    <path d="M45 25 L45 35 L43 35 L43 37 L47 37 L47 35 L45 35 Z" fill="#fff"/>
+    
+    <circle cx="350" cy="90" r="6" fill="#fff"/>
+    <path d="M347 87 L347 93 L345 93 L345 95 L349 95 L349 93 L347 93 Z" fill="#fff"/>
+    
+    <circle cx="320" cy="25" r="5" fill="#fff"/>
+    <path d="M318 23 L318 27 L316 27 L316 29 L320 29 L320 27 L318 27 Z" fill="#fff"/>
+  </g>
+  
+  <!-- Healing symbol -->
+  <g transform="translate(30, 60)">
+    <circle cx="0" cy="0" r="20" fill="none" stroke="#fff" stroke-width="3" opacity="0.8"/>
+    <path d="M-15 -15 L15 15 M-15 15 L15 -15" stroke="#fff" stroke-width="3" opacity="0.6"/>
+    <circle cx="0" cy="0" r="8" fill="#fff" opacity="0.3"/>
+  </g>
+  
+  <!-- Main text -->
+  <text x="200" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="url(#textGradient)" filter="url(#glow)">
+    Positive Healing Music
+  </text>
+  
+  <text x="200" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="url(#textGradient)" opacity="0.9">
+    Nhạc Chữa Lành Tích Cực
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="200" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="url(#textGradient)" opacity="0.7">
+    Healing Music for the Soul
+  </text>
+</svg>
